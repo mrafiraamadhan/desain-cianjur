@@ -1,6 +1,6 @@
 # Stasiun Pompa Jalan Cibaduyut, model 3D
 
-Model 3D interaktif untuk presentasi: saluran terbuka di underpass Jalan Tol Purbaleunyi, rumah pompa Jalan Cibaduyut (Kabupaten Bandung), dan saluran buang sampai Kali Cangkuang.
+Model 3D interaktif untuk presentasi: saluran terbuka di underpass Jalan Tol Purbaleunyi, rumah pompa Jalan Cibaduyut (Kabupaten Bandung), dan saluran buang di luar lahan tol sampai Kali Cangkuang.
 
 ## Cara memakai
 
